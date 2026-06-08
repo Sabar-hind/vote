@@ -1,0 +1,19 @@
+{
+  "name": "vote-electronique",
+  "version": "1.0.0",
+  "description": "Application de vote électronique pour l'élection d'un délégué",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js"
+  },
+  "keywords": ["vote", "election", "express", "mysql", "phpmyadmin"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.12.0"
+  }
+}
